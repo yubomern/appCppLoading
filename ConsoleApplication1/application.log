@@ -1,0 +1,5 @@
+[2026-04-30 00:29:10.539] [INFO] Application started
+[2026-04-30 00:29:10.548] [INFO] Processing file: sample.txt
+[2026-04-30 00:29:10.548] [INFO] Using threads: 8
+[2026-04-30 00:29:10.548] [INFO] Chunk size: 1024KB
+[2026-04-30 00:29:10.565] [ERROR] Error: Cannot open file: sample.txt

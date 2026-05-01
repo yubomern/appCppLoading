@@ -1,0 +1,7 @@
+﻿  ConsoleApplication1.cpp
+C:\Users\hp\Desktop\cviApp\ConsoleApplication1\ConsoleApplication1\FileProcessor.h(54,29): warning C4018: '<' : incompatibilité signed/unsigned
+  (compiler le fichier source 'ConsoleApplication1.cpp')
+  
+  ConsoleApplication1.vcxproj -> C:\Users\hp\Desktop\cviApp\ConsoleApplication1\x64\Debug\ConsoleApplication1.exe
+  'pwsh.exe' n'est pas reconnu en tant que commande interne
+  ou externe, un programme exécutable ou un fichier de commandes.
